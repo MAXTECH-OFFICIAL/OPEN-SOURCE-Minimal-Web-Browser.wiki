@@ -1,0 +1,1 @@
+As of today the version 2 is in development and planed to release in Q1 of 2027
